@@ -1,0 +1,13 @@
+Video URL:
+https://spe3cial222.github.io/player/?list=https://raw.githubusercontent.com/spe3cial222/421b5dfb471293a7/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://spe3cial222.github.io/player/?list=https://raw.githubusercontent.com/spe3cial222/421b5dfb471293a7/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Thumbnail URL:
+https://i.ibb.co/JjtMYmKm/Toonworld4all-Campfire-Cooking-in-Another-World-with-My-Absurd-Skill-S01-E06-1080p-x265-10bit-BDRip.jpg
+
+Subtitles:
+  - eng (Toonworld4all.me): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/5523c7987d021d4f_eng_0.ass
+  - eng (Signs & Songs): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/ab81eb5527e67b45_eng_1.ass
+  - eng (Dialogue): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/7a2b6aadc9dcea5c_eng_2.ass
